@@ -1,5 +1,10 @@
 package SRC.Model;
 
+/**
+ * Everything a user can ask the system to do. AuthService.canDo(user, action) says whether a role
+ * may do an action, and every service starts with auth.require(action).
+ * (This file already exists in the repository; only the comments are new.)
+ */
 public enum Action {
     Create_Teacher,
     Create_Student,
