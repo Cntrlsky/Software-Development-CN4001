@@ -1,1 +1,8 @@
 id,name,username,passwordHash,role
+1,Administrator,admin,210000:GjuaGChPyZL+ppezPjWZ4w==:ke5mOSJ99tHGrTCpxUaO+Jt17ReTs+Ko7CnkYjqkXwA=,ADMIN
+2,Mona Adel,mona.adel,210000:MmftjsSv+kBqf668cj1Ntw==:Fzhp6EM4ej+IVqiLO+rBaloayJxtKcMY+tKKAvb7QgQ=,TEACHER
+3,Karim Hassan,karim.hassan,210000:ow2SB+HZUHa0G1RIjekrRg==:Fl/9mzIkZfohBi1Os8eMFmP2KBUE7THGLu9Ea2gkEHI=,TEACHER
+4,Nour Salem,nour.salem,210000:znewMJSrA69SvX8zwF/JZg==:vE/KQ2ucs63K7wR0t42069De7kjZcl2GcnhaADOJoSc=,TEACHER
+5,Omar Fathy,omar.fathy,210000:frpGQnAmj8YyIY25iWBRCQ==:Qw1Yh4ZR1gMSk0ydfU8qoTxxuVBlycEzpuUdVsxjB38=,TEACHER
+6,Laila Mostafa,laila.mostafa,210000:h3bthHyKMOwjIdUtdtADEA==:c5YmvJb3T+4Za+jkhViEElO38YAOMMBP9t9cPAQXiNE=,TEACHER
+7,Youssef Nabil,youssef.nabil,210000:fxEX2Kez7dvIW4BZ8gcfJA==:9l+GTDKRTD7GiM70CFUEJnpH8AlPaGDYkHVR6aUe0Ls=,TEACHER
